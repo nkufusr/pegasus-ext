@@ -1,2 +1,0 @@
-"/usr/bin/gcc-ar-13" cr libpegasus-assets.a "CMakeFiles/pegasus-assets.dir/pegasus-assets_autogen/mocs_compilation.cpp.o" qrc_assets.o
-"/usr/bin/gcc-ranlib-13" libpegasus-assets.a

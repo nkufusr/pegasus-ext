@@ -1,2 +1,0 @@
-/usr/bin/ar qc libpegasus-locales.a "CMakeFiles/pegasus-locales.dir/pegasus-locales_autogen/mocs_compilation.cpp.o" "CMakeFiles/pegasus-locales.dir/qrc_locales.cpp.o"
-/usr/bin/ranlib libpegasus-locales.a

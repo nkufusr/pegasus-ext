@@ -1,7 +1,0 @@
-<?xml version="1.0"?>
-<RCC>
-    <qresource prefix="/qmlutils">
-        <file alias="AutoScroll.qml">../../../external/pegasus-frontend/src/qmlutils/AutoScroll.qml</file>
-        <file alias="HorizontalSwipeArea.qml">../../../external/pegasus-frontend/src/qmlutils/HorizontalSwipeArea.qml</file>
-    </qresource>
-</RCC>
