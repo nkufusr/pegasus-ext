@@ -1,0 +1,9 @@
+{
+  "name": "custom-dev-scripts",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "link-theme": "bash scripts/link-theme.sh",
+    "open-config": "xdg-open $HOME/.config/pegasus-frontend || true"
+  }
+}

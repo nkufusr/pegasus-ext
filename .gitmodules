@@ -1,0 +1,4 @@
+[submodule "external/pegasus-frontend"]
+	path = external/pegasus-frontend
+	url = https://gitee.com/badmon/pegasus-frontend.git
+	branch = master

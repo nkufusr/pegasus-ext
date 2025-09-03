@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="data.db">../../../../../external/pegasus-frontend/tests/backend/providers/playtime/data.db</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="test.cfg">../../../../external/pegasus-frontend/tests/backend/configfile/test.cfg</file>
+    </qresource>
+</RCC>
