@@ -1,0 +1,49 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index c4c30c3a..eb36e542 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -40,5 +40,9 @@ add_subdirectory(assets)
+ add_subdirectory(src)
+ 
+ 
+-enable_testing(true)
+-add_subdirectory(tests)
++# Make building tests optional (default OFF to avoid accidental test runs from IDEs)
++option(PEGASUS_BUILD_TESTS "Build test binaries" OFF)
++if(PEGASUS_BUILD_TESTS)
++    enable_testing(true)
++    add_subdirectory(tests)
++endif()
+diff --git a/cmake/PegasusQtUtils.cmake b/cmake/PegasusQtUtils.cmake
+index ea219849..50e0ceb3 100644
+--- a/cmake/PegasusQtUtils.cmake
++++ b/cmake/PegasusQtUtils.cmake
+@@ -7,8 +7,20 @@ macro(pegasus_require_qt)
+         COMPONENTS
+         ${ARGN})
+ 
+-    find_package(Qt6 COMPONENTS ${QTREQ_COMPONENTS} QUIET)
+-    if (NOT Qt6_FOUND)
++    # Prefer Qt6. Some components were renamed in Qt6 (eg. QmlImportScanner -> QmlTools).
++    set(_qt_components ${QTREQ_COMPONENTS})
++    list(REMOVE_ITEM _qt_components QmlImportScanner)
++
++    find_package(Qt6 COMPONENTS ${_qt_components} QUIET)
++
++    if (Qt6_FOUND)
++        # Try to provide replacement for QmlImportScanner if it was requested
++        list(FIND QTREQ_COMPONENTS QmlImportScanner _need_qml_import_scanner)
++        if (NOT _need_qml_import_scanner EQUAL -1)
++            find_package(Qt6 COMPONENTS QmlTools QUIET)
++        endif()
++    else()
++        # Fallback to Qt5 with the original component list
+         find_package(Qt5 5.15 COMPONENTS ${QTREQ_COMPONENTS} REQUIRED)
+     endif()
+ endmacro()
+diff --git a/thirdparty/SortFilterProxyModel b/thirdparty/SortFilterProxyModel
+--- a/thirdparty/SortFilterProxyModel
++++ b/thirdparty/SortFilterProxyModel
+@@ -1 +1 @@
+-Subproject commit 2061f8136ba372fd06c1928a610258b7d88cb144
++Subproject commit 2061f8136ba372fd06c1928a610258b7d88cb144-dirty

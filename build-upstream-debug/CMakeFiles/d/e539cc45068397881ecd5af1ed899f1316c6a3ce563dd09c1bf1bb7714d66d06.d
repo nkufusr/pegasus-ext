@@ -1,0 +1,25 @@
+assets/pegasus-assets_autogen/timestamp: \
+  /home/sa/work/pegasus-ext/external/pegasus-frontend/assets/CMakeLists.txt \
+  /home/sa/work/pegasus-ext/external/pegasus-frontend/assets/assets.qrc \
+  /home/sa/work/pegasus-ext/external/pegasus-frontend/cmake/PegasusCommonProps.cmake \
+  /home/sa/work/pegasus-ext/external/pegasus-frontend/cmake/PegasusQtUtils.cmake \
+  /usr/bin/cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ConfigVersion.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ModuleLocation.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtras.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake \
+  /usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreMacros.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
+  /usr/share/cmake-3.28/Modules/CMakeParseArguments.cmake \
+  /usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake \
+  /usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake \
+  /usr/share/cmake-3.28/Modules/CheckIPOSupported.cmake \
+  /usr/share/cmake-3.28/Modules/CheckIPOSupported/CMakeLists-CXX.txt.in \
+  /usr/share/cmake-3.28/Modules/CheckIPOSupported/foo.cpp \
+  /usr/share/cmake-3.28/Modules/CheckIPOSupported/main.cpp \
+  /usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake \
+  /usr/share/cmake-3.28/Modules/Internal/CheckFlagCommonConfig.cmake \
+  /usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake

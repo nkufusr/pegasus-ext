@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="expected.png">../../../../external/pegasus-frontend/tests/integration/blurhash/expected.png</file>
+    </qresource>
+</RCC>

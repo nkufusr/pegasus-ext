@@ -1,0 +1,33 @@
+{
+  "version": 5,
+  "configurePresets": [
+    {
+      "name": "qt5-debug",
+      "displayName": "Qt5 - Debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-upstream-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_PREFIX_PATH": "/usr/lib/x86_64-linux-gnu/cmake/Qt5",
+        "Qt6_DIR": "/nonexistent",
+        "CMAKE_DISABLE_FIND_PACKAGE_Qt6": "ON"
+      }
+    },
+    {
+      "name": "qt5-release",
+      "displayName": "Qt5 - Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-upstream",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_PREFIX_PATH": "/usr/lib/x86_64-linux-gnu/cmake/Qt5",
+        "Qt6_DIR": "/nonexistent",
+        "CMAKE_DISABLE_FIND_PACKAGE_Qt6": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "qt5-debug", "configurePreset": "qt5-debug" },
+    { "name": "qt5-release", "configurePreset": "qt5-release" }
+  ]
+}

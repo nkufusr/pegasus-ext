@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="empty/es/nothing_to_see_here">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/empty/es/nothing_to_see_here</file>
+        <file alias="basic/es/es_systems.cfg">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/basic/es/es_systems.cfg</file>
+        <file alias="basic/mysys1/game.ext">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/basic/mysys1/game.ext</file>
+        <file alias="gamelist/abs_image1.png">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/abs_image1.png</file>
+        <file alias="gamelist/abs_image2.png">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/abs_image2.png</file>
+        <file alias="gamelist/img/abs_image3.png">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/img/abs_image3.png</file>
+        <file alias="gamelist/es/es_systems.cfg">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/es/es_systems.cfg</file>
+        <file alias="gamelist/mysys1/game1.ext">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/mysys1/game1.ext</file>
+        <file alias="gamelist/mysys1/game2.ext">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/mysys1/game2.ext</file>
+        <file alias="gamelist/mysys1/gamelist.xml">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/mysys1/gamelist.xml</file>
+        <file alias="gamelist/mysys1/local_image1.png">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/mysys1/local_image1.png</file>
+        <file alias="gamelist/mysys1/local_image2.png">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/mysys1/local_image2.png</file>
+        <file alias="gamelist/mysys1/img/local_image3.png">../../../../../external/pegasus-frontend/tests/backend/providers/emulationstation/data/gamelist/mysys1/img/local_image3.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="asset_search/metadata.txt">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/metadata.txt</file>
+        <file alias="asset_search/mygame1.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/mygame1.ext</file>
+        <file alias="asset_search/mygame2.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/mygame2.ext</file>
+        <file alias="asset_search/mygame3.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/mygame3.ext</file>
+        <file alias="asset_search/subdir/mygame4.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/subdir/mygame4.ext</file>
+        <file alias="asset_search/media/mygame1/box_front.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/media/mygame1/box_front.png</file>
+        <file alias="asset_search/media/mygame1/video.mp4">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/media/mygame1/video.mp4</file>
+        <file alias="asset_search/media/mygame3/music.mp3">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/media/mygame3/music.mp3</file>
+        <file alias="asset_search/media/mygame3/screenshot.jpg">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/media/mygame3/screenshot.jpg</file>
+        <file alias="asset_search/media/subdir/mygame4/background.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search/media/subdir/mygame4/background.png</file>
+        <file alias="asset_search_by_title/metadata.txt">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_by_title/metadata.txt</file>
+        <file alias="asset_search_by_title/mygame.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_by_title/mygame.ext</file>
+        <file alias="asset_search_by_title/media/My Precious Game/box_front.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_by_title/media/My Precious Game/box_front.png</file>
+        <file alias="asset_search_by_title/media/My Precious Game/video.mp4">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_by_title/media/My Precious Game/video.mp4</file>
+        <file alias="asset_search_multifile/metadata.txt">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_multifile/metadata.txt</file>
+        <file alias="asset_search_multifile/mygame.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_multifile/mygame.ext</file>
+        <file alias="asset_search_multifile/media/mygame/screenshot01.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_multifile/media/mygame/screenshot01.png</file>
+        <file alias="asset_search_multifile/media/mygame/screenshot02.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/asset_search_multifile/media/mygame/screenshot02.png</file>
+        <file alias="separate_media_dirs/games-a/game1.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/separate_media_dirs/games-a/game1.ext</file>
+        <file alias="separate_media_dirs/games-a/media/Game 1/box_front.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/separate_media_dirs/games-a/media/Game 1/box_front.png</file>
+        <file alias="separate_media_dirs/games-b/game2.ext">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/separate_media_dirs/games-b/game2.ext</file>
+        <file alias="separate_media_dirs/games-b/.media/Game 2/box_front.png">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/separate_media_dirs/games-b/.media/Game 2/box_front.png</file>
+        <file alias="separate_media_dirs/metadata/metadata.pegasus.txt">../../../../../external/pegasus-frontend/tests/backend/providers/pegasus_media/data/separate_media_dirs/metadata/metadata.pegasus.txt</file>
+    </qresource>
+</RCC>

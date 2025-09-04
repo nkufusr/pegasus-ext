@@ -1,0 +1,128 @@
+{
+	"BUILD_DIR" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/test_Memory_autogen",
+	"CMAKE_BINARY_DIR" : "/home/sa/work/pegasus-ext/build-upstream-debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/sa/work/pegasus-ext/external/pegasus-frontend/tests/backend/model/memory",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/sa/work/pegasus-ext/external/pegasus-frontend/tests/backend/model/memory/CMakeLists.txt"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/sa/work/pegasus-ext/external/pegasus-frontend",
+	"DEP_FILE" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/test_Memory_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "test_Memory_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/sa/work/pegasus-ext/external/pegasus-frontend/tests/backend/model/memory/Container.h",
+			"MU",
+			"EWIEGA46WW/moc_Container.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/test_Memory_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/test_Memory_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"GIT_DATE=\"2023-12-05\"",
+		"GIT_REVISION=\"alpha16-74-g86d3eed5-dirty\"",
+		"QT_CORE_LIB",
+		"QT_DEPRECATED_WARNINGS",
+		"QT_DISABLE_DEPRECATED_BEFORE=0x050F00",
+		"QT_GUI_LIB",
+		"QT_MULTIMEDIA_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_CAST_TO_ASCII",
+		"QT_NO_FOREACH",
+		"QT_NO_JAVA_STYLE_ITERATORS",
+		"QT_NO_NARROWING_CONVERSIONS_IN_CONNECT",
+		"QT_NO_PROCESS_COMBINED_ARGUMENT_START",
+		"QT_NO_URL_CAST_FROM_STRING",
+		"QT_QMLMODELS_LIB",
+		"QT_QML_LIB",
+		"QT_QUICK_LIB",
+		"QT_SQL_LIB",
+		"QT_SVG_LIB",
+		"QT_TESTCASE_BUILDDIR=\"/home/sa/work/pegasus-ext/build-upstream-debug\"",
+		"QT_TESTLIB_LIB",
+		"QT_WIDGETS_LIB",
+		"SDL_MAIN_HANDLED"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory",
+		"/home/sa/work/pegasus-ext/external/pegasus-frontend/tests/backend/model/memory",
+		"/home/sa/work/pegasus-ext/external/pegasus-frontend/thirdparty",
+		"/home/sa/work/pegasus-ext/external/pegasus-frontend/src/backend",
+		"/home/sa/work/pegasus-ext/external/pegasus-frontend/thirdparty/SortFilterProxyModel",
+		"/usr/include/x86_64-linux-gnu/qt5",
+		"/usr/include/x86_64-linux-gnu/qt5/QtTest",
+		"/usr/include/x86_64-linux-gnu/qt5/QtCore",
+		"/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQml",
+		"/usr/include/x86_64-linux-gnu/qt5/QtNetwork",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQuick",
+		"/usr/include/x86_64-linux-gnu/qt5/QtQmlModels",
+		"/usr/include/x86_64-linux-gnu/qt5/QtGui",
+		"/usr/include/x86_64-linux-gnu/qt5/QtMultimedia",
+		"/usr/include/x86_64-linux-gnu/qt5/QtSql",
+		"/usr/include/x86_64-linux-gnu/qt5/QtSvg",
+		"/usr/include/x86_64-linux-gnu/qt5/QtWidgets",
+		"/usr/include/SDL2",
+		"/usr/include/c++/13",
+		"/usr/include/x86_64-linux-gnu/c++/13",
+		"/usr/include/c++/13/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/13/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/test_Memory_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 24,
+	"PARSE_CACHE_FILE" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/CMakeFiles/test_Memory_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt5/bin/moc",
+	"QT_UIC_EXECUTABLE" : "/usr/lib/qt5/bin/uic",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 15,
+	"SETTINGS_FILE" : "/home/sa/work/pegasus-ext/build-upstream-debug/tests/backend/model/memory/CMakeFiles/test_Memory_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/sa/work/pegasus-ext/external/pegasus-frontend/tests/backend/model/memory/Container.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/sa/work/pegasus-ext/external/pegasus-frontend/tests/backend/model/memory/test_Memory.cpp",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"VERBOSITY" : 0
+}
